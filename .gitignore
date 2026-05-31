@@ -1,0 +1,38 @@
+# Maven build outputs
+target/
+*.war
+*.sar
+*.ear
+*.class
+
+# Eclipse IDE
+.metadata
+.classpath
+.project
+.settings/
+.factorypath
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# NetBeans IDE
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# OS specific files
+Thumbs.db
+.DS_Store
+
+# Log files
+*.log
+
+# Local crash logs
+hs_err_pid*
